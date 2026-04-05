@@ -44,7 +44,7 @@ color:white;
 text-decoration:none;
 }
 .navbar a:hover{
-color:#3b82f6; /* warna biru */
+color:#3b82f6; 
 }
 
 .menu-toggle{
@@ -78,12 +78,12 @@ opacity:0.8;
 
 /* BUTTON UTAMA */
 .btn-primary{
-display:inline-block; /* 🔥 WAJIB untuk <a> */
+display:inline-block; 
 padding:12px 30px;
 background: linear-gradient(90deg,#3b82f6,#06b6d4);
 color:white;
 border-radius:30px;
-text-decoration:none; /* hilangkan underline */
+text-decoration:none;
 cursor:pointer;
 transition:0.3s;
 }
