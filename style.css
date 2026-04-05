@@ -1,0 +1,303 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background: linear-gradient(135deg,#020617,#0f172a);
+color:white;
+}
+
+/* NAVBAR */
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 10%;
+backdrop-filter: blur(10px);
+background: rgba(255,255,255,0.05);
+z-index:1000;
+}
+
+.logo{
+font-weight:bold;
+font-size:20px;
+}
+
+.navbar ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+}
+.navbar a:hover{
+color:#3b82f6; /* warna biru */
+}
+
+.menu-toggle{
+display:none;
+cursor:pointer;
+}
+
+/* HERO */
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:140px 10% 80px;
+gap:40px;
+}
+
+.hero-text h1{
+font-size:48px;
+margin-bottom:20px;
+background: linear-gradient(90deg,#3b82f6,#06b6d4);
+background-clip:text;
+-webkit-background-clip:text;
+color:transparent;
+-webkit-text-fill-color:transparent;
+}
+
+.hero-text p{
+margin-bottom:20px;
+opacity:0.8;
+}
+
+/* BUTTON UTAMA */
+.btn-primary{
+display:inline-block; /* 🔥 WAJIB untuk <a> */
+padding:12px 30px;
+background: linear-gradient(90deg,#3b82f6,#06b6d4);
+color:white;
+border-radius:30px;
+text-decoration:none; /* hilangkan underline */
+cursor:pointer;
+transition:0.3s;
+}
+
+
+.btn-primary:hover{
+transform:translateY(-3px) scale(1.05);
+box-shadow:0 10px 25px rgba(59,130,246,0.5);
+}
+
+.hero-img img{
+width:380px;
+border-radius:20px;
+transition:0.4s ease;
+}
+
+
+.hero-img img:hover{
+transform:scale(1.05) translateY(-5px);
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* FEATURES */
+.features{
+text-align:center;
+padding:80px 10%;
+}
+
+.feature-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:40px;
+}
+
+.feature-box{
+background: rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+transition:0.3s;
+}
+
+.feature-box:hover{
+transform:translateY(-8px);
+}
+
+/* product */
+.product{
+padding:80px 10%;
+text-align:center;
+}
+
+/* JARAK JUDUL KE SLIDER */
+.product h2{
+margin-bottom:40px;
+}
+
+
+.swiper{
+max-width:1200px;
+margin:auto;
+}
+
+.swiper-slide{
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* CARD BESAR */
+.card{
+width:100%;
+height: 29rem;
+max-width:900px;
+background:#1e293b;
+border-radius:20px;
+overflow:hidden;
+margin:auto;
+}
+
+/* GAMBAR BESAR */
+.card img{
+width:100%;
+height:60vh;
+object-fit:cover;
+display:block;
+}
+
+/* TEXT */
+.card h3{
+margin:15px;
+font-size:20px;
+}
+
+.card p{
+margin:0 15px 20px;
+font-size:15px;
+opacity:0.8;
+}
+
+/* CONTACT */
+.contact{
+padding:80px 10%;
+text-align:center;
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:500px;
+margin:30px auto;
+}
+
+.contact input,
+.contact textarea{
+padding:12px;
+border:none;
+border-radius:8px;
+background:#1e293b;
+color:white;
+}
+
+.contact button{
+padding:12px;
+border:none;
+background: linear-gradient(90deg,#3b82f6,#06b6d4);
+color:white;
+border-radius:25px;
+cursor:pointer;
+}
+
+.contact button{
+padding:12px;
+border:none;
+background: linear-gradient(90deg,#3b82f6,#06b6d4);
+color:white;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.contact button:hover{
+transform:translateY(-3px) scale(1.05);
+box-shadow:0 10px 25px rgba(59,130,246,0.5);
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:60px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.menu-toggle{
+display:block;
+font-size:24px;
+}
+
+.navbar{
+padding:15px 5%;
+}
+
+.navbar ul{
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+background:#020617;
+flex-direction:column;
+align-items:center;
+gap:20px;
+padding:20px 0;
+display:none;
+}
+
+.navbar ul.active{
+display:flex;
+}
+
+
+/* HERO */
+.hero{
+flex-direction:column;
+text-align:center;
+padding-top:120px;
+}
+
+.hero-img img{
+width:100%;
+max-width:280px;
+}
+
+/* FEATURES */
+.feature-container{
+grid-template-columns:1fr;
+}
+
+/* PRODUCT */
+.card{
+max-width:95%;
+}
+
+.card img{
+height:40vh;
+}
+
+/* CONTACT */
+.contact form{
+width:90%;
+}
+
+}
